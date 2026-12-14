@@ -7,7 +7,7 @@
 //   preview: previews/tech-card.jpg      (image in templates/, optional)
 //   category / source / sourceUrl / license / order   (optional; shown on the template card)
 //   ---
-// Sub-folders (e.g. templates/lemo/) are scanned too.
+// Sub-folders (e.g. templates/viral-explainer/) are scanned too.
 //   <detailed instructions for any AI>
 import fs from 'node:fs';
 import path from 'node:path';

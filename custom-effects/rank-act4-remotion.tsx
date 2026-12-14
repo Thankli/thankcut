@@ -28,17 +28,17 @@ export const meta = {
   ],
 };
 
-/** Native 60fps Lemo Template Gallery showcasing real workbench Lemo templates (User Request!) */
-function NativeLemoGallery60fps({ t, k }: { t: number; k: number }) {
+/** Native 60fps Template Gallery showcasing built-in ThankCut templates */
+function NativeTemplateGallery60fps({ t, k }: { t: number; k: number }) {
   const lt = Math.max(0, t - 5.20);
-  const base = 'http://127.0.0.1:3001/media/';
+  const base = 'http://127.0.0.1:3001/api/templates/previews/';
   const items = [
-    { img: `${base}lemo-dark-keynote.jpg`, name: 'Dark Keynote · 暗黑发布会', tag: '60fps' },
-    { img: `${base}lemo-dataviz.jpg`, name: 'DataViz · 高级数据动效', tag: '热门' },
-    { img: `${base}lemo-swiss-motion.jpg`, name: 'Swiss Motion · 瑞士平面', tag: '极简' },
-    { img: `${base}lemo-blueprint.jpg`, name: 'Blueprint · 工程蓝图', tag: '科技' },
-    { img: `${base}lemo-desktop-flythrough.jpg`, name: 'Desktop Fly · 桌面穿行', tag: '运镜' },
-    { img: `${base}lemo-briefing-board.jpg`, name: 'Briefing Board · 简报墙', tag: '拆解' },
+    { img: `${base}viral-pro.jpg`, name: '天空日落 Pro · 成片级', tag: '60fps' },
+    { img: `${base}viral-sky.jpg`, name: '天空日落 · 口播讲解', tag: '热门' },
+    { img: `${base}viral-orange.jpg`, name: '暖橙渐变 · 爆款口播', tag: '高能' },
+    { img: `${base}viral-checker.jpg`, name: '棋盘格便签 · 干货拆解', tag: '极简' },
+    { img: `${base}tech-card.jpg`, name: '白底卡片 · 科技讲解', tag: '科技' },
+    { img: `${base}screen-dive-v2.jpg`, name: '屏幕穿越 · 软件演示', tag: '运镜' },
   ];
   const activeIdx = lt < 1.6 ? 0 : lt < 3.2 ? 1 : 2;
 
@@ -46,8 +46,8 @@ function NativeLemoGallery60fps({ t, k }: { t: number; k: number }) {
     <div style={{ width: '100%', height: '100%', background: '#0F131B', padding: Math.round(22 * k), display: 'flex', flexDirection: 'column', gap: Math.round(16 * k), fontFamily: ZH, position: 'relative' }}>
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: Math.round(10 * k) }}>
-          <span style={{ padding: `${Math.round(3 * k)}px ${Math.round(10 * k)}px`, borderRadius: 6, background: HYBRID.orange, color: '#FFFFFF', fontSize: Math.round(14 * k), fontWeight: 700 }}>Lemo 模板库</span>
-          <span style={{ fontSize: Math.round(18 * k), fontWeight: 700, color: '#FFFFFF' }}>60+ 套现成高级动效模板 · 一键套用</span>
+          <span style={{ padding: `${Math.round(3 * k)}px ${Math.round(10 * k)}px`, borderRadius: 6, background: HYBRID.orange, color: '#FFFFFF', fontSize: Math.round(14 * k), fontWeight: 700 }}>风格模板库</span>
+          <span style={{ fontSize: Math.round(18 * k), fontWeight: 700, color: '#FFFFFF' }}>6 套现成口播与科技动效模板 · 一键套用</span>
         </div>
         <span style={{ fontSize: Math.round(14 * k), color: '#94A3B8' }}>1920×1080 · 60fps 原生代码</span>
       </div>
@@ -249,10 +249,10 @@ export default function RankAct4Remotion({
           </MacWindow>
         </CrossScene>
 
-        {/* SCENE 1B (5.20 - 10.05s) [User Request!]: 展示工作台真实 Lemo 现成剪辑模板画廊！ */}
+        {/* SCENE 1B (5.20 - 10.05s): 展示工作台真实风格模板画廊 */}
         <CrossScene t={t} start={5.20} end={10.05} fade={0.44} k={k}>
-          <MacWindow k={k} title="搭配现成剪辑模板 · Lemo 60fps 质感拉满" tag="★ 质感天花板" tagColor={HYBRID.orange}>
-            <NativeLemoGallery60fps t={t} k={k} />
+          <MacWindow k={k} title="搭配现成剪辑模板 · 60fps 质感拉满" tag="★ 质感天花板" tagColor={HYBRID.orange}>
+            <NativeTemplateGallery60fps t={t} k={k} />
           </MacWindow>
         </CrossScene>
 

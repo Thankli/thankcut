@@ -18,21 +18,21 @@ export default function McpWorkbenchDemo25s() {
   const t = frame / fps;
 
   // --- Phase 1: Left Chat Prompt Typing (0.15s -> 2.15s) & Send (2.35s) ---
-  const promptText = '开始按我之前的 Lemo 模版风格剪这段视频吧';
+  const promptText = '开始按我之前的天空日落 Pro 模板风格剪这段视频吧';
   const sent = t >= 2.35;
   const typedCount = sent ? 0 : Math.min(promptText.length, Math.floor(Math.max(0, t - 0.25) * 14));
   const inputDisplay = sent ? '' : promptText.slice(0, typedCount);
 
   // --- Phase 2: 4 MCP Execution Steps (3.0s -> 18.8s) ---
   const steps = [
-    { at: 3.0, doneAt: 5.8, txt: '读取本地 Lemo 动效模板与暖石视觉规范' },
+    { at: 3.0, doneAt: 5.8, txt: '读取本地 ThankCut 风格模板与视觉规范' },
     { at: 6.2, doneAt: 9.5, txt: '对齐口播人声波形 · 生成 56 条鸿蒙双语字幕' },
     { at: 9.8, doneAt: 15.0, txt: '实时铺设 6 幕原生 60fps 动效与 0.44s 叠化' },
     { at: 15.2, doneAt: 18.5, txt: '自动铺设 36 处转场音效并完成全片自检' },
   ];
 
   const logs = [
-    { at: 3.1, txt: '> mcp.get_template("lemo-stone-v4")' },
+    { at: 3.1, txt: '> mcp.get_template("viral-pro")' },
     { at: 3.8, txt: '> mcp.apply_patch({ track: "fx1", clip: "rk34stoneb.png" })' },
     { at: 6.4, txt: '> mcp.apply_patch({ track: "sub", count: 56, font: "HarmonyOS" })' },
     { at: 10.0, txt: '> mcp.apply_patch({ track: "fx2/fx3/fx8", acts: 6, overlap: "0.44s" })' },
@@ -136,7 +136,7 @@ export default function McpWorkbenchDemo25s() {
     { img: `${MEDIA}demo_prev_1.png`, label: '四套横评卡', at: 4.6 },
     { img: `${MEDIA}demo_prev_3.png`, label: '天梯柱状图', at: 5.1 },
     { img: `${MEDIA}demo_prev_4.png`, label: '剪映 VIP墙', at: 5.5 },
-    { img: `${MEDIA}demo_prev_5.png`, label: 'Lemo 模板库', at: 5.8 },
+    { img: `${MEDIA}demo_prev_5.png`, label: '原创模板库', at: 5.8 },
   ];
 
   const waveHeights = [22, 48, 36, 70, 52, 28, 80, 62, 34, 74, 46, 26, 68, 54, 38, 82, 50, 30, 64, 44, 72, 36, 58, 42, 76, 48, 32, 66, 52, 40, 70, 34, 56, 46, 62, 30, 74, 50, 38, 60];
@@ -172,7 +172,7 @@ export default function McpWorkbenchDemo25s() {
           <div style={{ flex: 1, padding: Math.round(20 * k), display: 'flex', flexDirection: 'column', gap: Math.round(16 * k), overflow: 'hidden' }}>
             {/* System Context Card */}
             <div style={{ padding: `${Math.round(14 * k)}px ${Math.round(16 * k)}px`, borderRadius: Math.round(14 * k), background: '#FFFFFF', border: '1px solid #E2E8F0', fontSize: Math.round(15 * k), lineHeight: 1.6, color: '#475569' }}>
-              本地工作台已预装：<strong style={{ color: '#0F172A' }}>Lemo 动效模板库 + 暖石灰石视觉规范 + 鸿蒙双语字幕</strong>。直接说出剪辑需求，即可通过 MCP 实时编排右侧时间轴。
+              本地工作台已预装：<strong style={{ color: '#0F172A' }}>ThankCut 原创动效模板库 + 剪辑师规范 + 自动字幕</strong>。直接说出剪辑需求，即可通过 MCP 实时编排右侧时间轴。
             </div>
 
             {/* User Sent Bubble (appears at 2.35s) */}
@@ -588,7 +588,7 @@ export default function McpWorkbenchDemo25s() {
                         zIndex: resizeClip2Active ? 10 : 2,
                       }}
                     >
-                      <span>第4幕·纯代码Remotion与Lemo模板</span>
+                      <span>第4幕·原生Remotion与风格模板</span>
                       {resizeClip2Active ? <span style={{ width: 4, height: '70%', borderRadius: 99, background: '#FACC15' }} /> : null}
                     </div>
                   ) : null}

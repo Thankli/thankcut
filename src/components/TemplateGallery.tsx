@@ -69,15 +69,6 @@ export const TemplateGallery: React.FC<{
             </section>
           ))}
           {!groups.length ? <p className="muted">没有找到匹配的模板</p> : null}
-          {templates.some((t) => t.source) ? (
-            <p className="muted small tpl-credit">
-              带「来源」的模板来自 Lemo-Opuscar（LemoLab · Lemomo，
-              <a href="https://github.com/lemomo-ai/lemo-opuscar" target="_blank" rel="noreferrer">
-                github.com/lemomo-ai/lemo-opuscar
-              </a>
-              ）：风格说明 MIT 许可，预览图 CC BY 4.0（© LemoLab，已缩小）。用这些风格做的视频建议在简介里注明风格来源。
-            </p>
-          ) : null}
         </div>
       </div>
     </div>

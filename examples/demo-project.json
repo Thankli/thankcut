@@ -1,0 +1,246 @@
+{
+  "name": "ThankCut-快速体验演示工程",
+  "orientation": "landscape",
+  "fps": 30,
+  "background": "#f7f3ea",
+  "media": [],
+  "fxTracks": 4,
+  "subtitleStyle": {
+    "fontSize": 46,
+    "color": "#ffffff",
+    "strokeColor": "#111827",
+    "bottom": 7,
+    "background": true,
+    "font": "",
+    "outline": true,
+    "shadow": true
+  },
+  "items": [
+    {
+      "id": "demo-bg-1",
+      "track": "bg",
+      "type": "backdrop",
+      "start": 0,
+      "duration": 360,
+      "props": {
+        "color": "#f7f3ea",
+        "pattern": "grid",
+        "opacity": 1
+      }
+    },
+    {
+      "id": "demo-tag-1",
+      "track": "fx4",
+      "type": "chapterTag",
+      "start": 0,
+      "duration": 360,
+      "props": {
+        "num": "01",
+        "label": "ThankCut · AI Agent 实时剪辑演示",
+        "position": "tl",
+        "color": "#111214",
+        "scale": 1
+      }
+    },
+    {
+      "id": "demo-prompt-1",
+      "track": "fx1",
+      "type": "promptBox",
+      "start": 0,
+      "duration": 120,
+      "props": {
+        "text": "帮我把这段口播自动识别字幕，按白底卡片风格配上重点关键词、数据图表和音效",
+        "placeholder": "对 Antigravity / Codex / Claude Code / Cursor 说…",
+        "cps": 24,
+        "theme": "light",
+        "accent": "#ff7a45",
+        "x": 50,
+        "y": 30,
+        "w": 68
+      }
+    },
+    {
+      "id": "demo-pill-1",
+      "track": "fx2",
+      "type": "text",
+      "start": 36,
+      "duration": 84,
+      "props": {
+        "text": "装完 MCP，【右侧弹窗直接剪】",
+        "style": "blurSlide",
+        "words": "",
+        "sub": "",
+        "size": 84,
+        "color": "#ffffff",
+        "accent": "#ff7a45",
+        "font": "sans",
+        "weight": "900",
+        "align": "center",
+        "x": 50,
+        "y": 62,
+        "bg": "pill",
+        "speed": 1.3,
+        "joinSpaces": false,
+        "pill": true,
+        "italicAccent": false,
+        "shadow": false,
+        "beatSec": 0.5,
+        "exitSec": 0.25
+      }
+    },
+    {
+      "id": "demo-tr-1",
+      "track": "fx3",
+      "type": "transition",
+      "start": 112,
+      "duration": 18,
+      "props": {
+        "style": "wipe",
+        "color": "#ff7a45",
+        "color2": "#1b1b1b",
+        "x": 50,
+        "y": 50
+      }
+    },
+    {
+      "id": "demo-bar-1",
+      "track": "fx1",
+      "type": "bar",
+      "start": 120,
+      "duration": 120,
+      "props": {
+        "title": "一条口播视频制作耗时对比（分钟）",
+        "unit": "分钟",
+        "data": "纯手动剪辑,90\n传统写代码渲染,45\nThankCut + AI Agent,8",
+        "horizontal": true,
+        "highlightLast": true,
+        "color": "#ff7a45",
+        "card": true,
+        "animSec": 1.1,
+        "x": 50,
+        "y": 50,
+        "w": 66
+      }
+    },
+    {
+      "id": "demo-ann-1",
+      "track": "fx2",
+      "type": "annotate",
+      "start": 156,
+      "duration": 78,
+      "props": {
+        "shape": "circle",
+        "x": 36,
+        "y": 64,
+        "w": 18,
+        "h": 14,
+        "rotate": -4,
+        "color": "#e8382f",
+        "stroke": 8,
+        "drawSec": 0.45
+      }
+    },
+    {
+      "id": "demo-agenda-1",
+      "track": "fx1",
+      "type": "agenda",
+      "start": 240,
+      "duration": 120,
+      "props": {
+        "items": "一句话让 AI Agent 自动装好\n右侧实时预览多轨时间轴\n83 种内置动效 + 66 个 Remotion 组件\n一键导出 MP4 / 透明 MOV / PR / 剪映草稿",
+        "current": 2,
+        "accent": "#ff7a45",
+        "y": 46,
+        "scale": 1
+      }
+    },
+    {
+      "id": "demo-lower-1",
+      "track": "fx2",
+      "type": "lowerThird",
+      "start": 255,
+      "duration": 100,
+      "props": {
+        "title": "ThankCut 开源剪辑工作台",
+        "subtitle": "github.com/Thankli/thankcut · MIT License",
+        "color": "#ff7a45",
+        "position": "bl",
+        "scale": 1
+      }
+    },
+    {
+      "id": "demo-sub-1",
+      "track": "sub",
+      "type": "subtitle",
+      "start": 0,
+      "duration": 118,
+      "props": {
+        "text": "给任意 AI Agent 装上 ThankCut，右侧直接弹开可视化剪辑工作台"
+      }
+    },
+    {
+      "id": "demo-sub-2",
+      "track": "sub",
+      "type": "subtitle",
+      "start": 122,
+      "duration": 116,
+      "props": {
+        "text": "边对话边自动排动效、字幕与数据图表，一条口播几分钟就能出初剪"
+      }
+    },
+    {
+      "id": "demo-sub-3",
+      "track": "sub",
+      "type": "subtitle",
+      "start": 242,
+      "duration": 116,
+      "props": {
+        "text": "每个轨道块都能随时微调，支持导出 MP4、透明 MOV、PR 与剪映草稿"
+      }
+    },
+    {
+      "id": "demo-sfx-1",
+      "track": "sfx1",
+      "type": "sfx",
+      "start": 36,
+      "duration": 15,
+      "props": {
+        "sound": "pop",
+        "volume": 0.65
+      }
+    },
+    {
+      "id": "demo-sfx-2",
+      "track": "sfx1",
+      "type": "sfx",
+      "start": 112,
+      "duration": 18,
+      "props": {
+        "sound": "swish",
+        "volume": 0.6
+      }
+    },
+    {
+      "id": "demo-sfx-3",
+      "track": "sfx1",
+      "type": "sfx",
+      "start": 156,
+      "duration": 18,
+      "props": {
+        "sound": "marker",
+        "volume": 0.6
+      }
+    },
+    {
+      "id": "demo-sfx-4",
+      "track": "sfx1",
+      "type": "sfx",
+      "start": 240,
+      "duration": 20,
+      "props": {
+        "sound": "success",
+        "volume": 0.65
+      }
+    }
+  ]
+}
