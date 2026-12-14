@@ -1,0 +1,31 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Python virtual environment & downloaded speech models
+.venv/
+venv/
+__pycache__/
+*.pyc
+models/
+
+# User workspace (projects, media, exports, backups, ai-config.json with API keys)
+workspace/
+
+# Personal custom SFX (keep guide)
+my-sfx/*
+!my-sfx/使用说明.txt
+
+# Editor & effect history backups
+custom-effects/.history/
+
+# Environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
