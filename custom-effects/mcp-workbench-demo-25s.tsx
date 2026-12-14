@@ -18,7 +18,7 @@ export default function McpWorkbenchDemo25s() {
   const t = frame / fps;
 
   // --- Phase 1: Left Chat Prompt Typing (0.15s -> 2.15s) & Send (2.35s) ---
-  const promptText = '开始按我之前的天空日落 Pro 模板风格剪这段视频吧';
+  const promptText = '开始按橙色 Pro 落日模版风格剪这段视频吧';
   const sent = t >= 2.35;
   const typedCount = sent ? 0 : Math.min(promptText.length, Math.floor(Math.max(0, t - 0.25) * 14));
   const inputDisplay = sent ? '' : promptText.slice(0, typedCount);
@@ -32,7 +32,7 @@ export default function McpWorkbenchDemo25s() {
   ];
 
   const logs = [
-    { at: 3.1, txt: '> mcp.get_template("viral-pro")' },
+    { at: 3.1, txt: '> mcp.get_template("orange-sunset-pro")' },
     { at: 3.8, txt: '> mcp.apply_patch({ track: "fx1", clip: "rk34stoneb.png" })' },
     { at: 6.4, txt: '> mcp.apply_patch({ track: "sub", count: 56, font: "HarmonyOS" })' },
     { at: 10.0, txt: '> mcp.apply_patch({ track: "fx2/fx3/fx8", acts: 6, overlap: "0.44s" })' },

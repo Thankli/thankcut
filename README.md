@@ -47,22 +47,20 @@
 </details>
 
 > 装完之后怎么用？直接在你的 AI Agent 对话框里说：  
-> **「把 `D:\素材\口播.mp4` 导入工作台、识别字幕，按天空日落 Pro 模板配上重点关键词、数据图表和音效」**  
+> **「把 `D:\素材\口播.mp4` 导入工作台、识别字幕，按橙色 Pro 落日模版（`orange-sunset-pro`）配上重点关键词、Pro 组件和音效」**  
 > AI 会通过 MCP 实时改写时间轴，你右侧打开的 `http://127.0.0.1:3001` 会秒级同步刷新，不满意的地方直接拖拽微调或 `Ctrl+Z` 撤回。
 
 ---
 
-## 内置 6 套原创风格模板预览
+## 内置唯一终版风格模板：橙色 Pro 落日模版（`orange-sunset-pro`）
 
-全部为项目内置原创口播 / 科技讲解模板（无第三方版权负担，支持在 `templates/` 下按 Markdown 格式自由新增或定制）：
+仓库只保留一套打磨到成片级的终版口播模板 [`templates/orange-sunset-pro.md`](./templates/orange-sunset-pro.md)（无第三方版权负担，你也可以在 `templates/` 下按 Markdown 格式自由扩写自己的风格）：
 
-| 天空日落 Pro · 成片级口播 (`viral-pro`) | 天空日落 · 口播讲解 (`viral-sky`) | 暖橙渐变 · 爆款口播 (`viral-orange`) |
-| :---: | :---: | :---: |
-| ![天空日落 Pro](./templates/previews/viral-pro.jpg) | ![天空日落](./templates/previews/viral-sky.jpg) | ![暖橙渐变](./templates/previews/viral-orange.jpg) |
+![橙色 Pro 落日模版 · 天空日落终版](./templates/previews/orange-sunset-pro.jpg)
 
-| 棋盘格便签 · 干货拆解 (`viral-checker`) | 白底卡片 · 科技讲解 (`tech-card`) | 屏幕穿越 · 软件演示 (`screen-dive`) |
-| :---: | :---: | :---: |
-| ![棋盘格便签](./templates/previews/viral-checker.jpg) | ![白底卡片](./templates/previews/tech-card.jpg) | ![屏幕穿越](./templates/previews/screen-dive-v2.jpg) |
+- **视觉体系**：天空日落 6 层蓝橙长虹玻璃竖纹背景（`c-bg-sky-sunset`）+ 宝石蓝玻璃卡 + 爱马仕橙高光（`#FF7A3D` / `#FF9A62`）+ 天蓝点缀（`#86D8FF`）
+- **6 大 Pro 级组件开箱即用**：`c-pro-vs-hook`（对比开头）、`c-pro-clone-wall`（3D 同质化卡片墙）、`c-pro-big-word`（RGB 色差大字砸入）、`c-pro-word-rail`（快切词条轨道）、`c-pro-sync-list`（逐字同步高亮列表）、`c-pro-light-leak`（暖橙漏光遮切转场）
+- **终版超清与响度标准**：鸿蒙黑体 `HarmonyOS Sans SC` 双语字幕（`【关键词】` 亮橙高亮）+ 真 `60fps` + Remotion 导出默认开启 **`imageFormat: 'png'` 无损中间帧 + `crf: 15`** + `-11.9 LUFS` 纯人声响度质检清单
 
 ---
 
@@ -158,7 +156,7 @@ thankcut/
 ├── src/               # React + Remotion 前端工作台与 83 种内置动效预设
 ├── server/            # Express 本地服务、MCP Server、语音识别与多格式导出
 ├── custom-effects/    # 66 个可直接修改源码的 Remotion 自定义组件与片段
-├── templates/         # 6 套原创风格模板（含预览图）+ 剪辑师规范 editor.md
+├── templates/         # 唯一终版风格模板 orange-sunset-pro.md（含预览图）+ 剪辑师规范 editor.md
 ├── examples/          # 零 Key / 零素材 12 秒快速体验演示工程
 ├── assets/            # 114 个 CC0 可商用真实音效与来源声明
 ├── scripts/           # CLI 工具（wb.mjs 等）

@@ -1,13 +1,13 @@
 // Style templates: Markdown files in /templates with a small front-matter header.
 //   ---
-//   id: tech-card
-//   name: 白底卡片 · 科技讲解
+//   id: orange-sunset-pro
+//   name: 橙色 Pro 落日模版 · 天空日落终版
 //   description: …
-//   settings: {"background": "#ffffff", "subtitleStyle": {...}}   (JSON, optional)
-//   preview: previews/tech-card.jpg      (image in templates/, optional)
+//   settings: {"background": "#0A1C3C", "subtitleStyle": {...}}   (JSON, optional)
+//   preview: previews/orange-sunset-pro.jpg      (image in templates/, optional)
 //   category / source / sourceUrl / license / order   (optional; shown on the template card)
 //   ---
-// Sub-folders (e.g. templates/viral-explainer/) are scanned too.
+// Sub-folders under templates/ are scanned too.
 //   <detailed instructions for any AI>
 import fs from 'node:fs';
 import path from 'node:path';

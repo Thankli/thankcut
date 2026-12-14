@@ -83,7 +83,7 @@ export default function V7McpLiveDemo({
                 {[
                   { cmd: 'transcribe_media() → 77 条逐字字幕', at: 0.6 },
                   { cmd: 'apply_patch(fx) → 天空Pro动效铺轨', at: 2.2 },
-                  { cmd: 'auto_sfx(viral-pro) → 节奏音效对齐', at: 4.0 },
+                  { cmd: 'auto_sfx(orange-sunset-pro) → 节奏音效对齐', at: 4.0 },
                   { cmd: 'ws://127.0.0.1:3001 → 实时热刷新 ✓', at: 5.8 },
                 ].map((item, idx) => {
                   const on = t >= item.at;

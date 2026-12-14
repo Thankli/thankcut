@@ -437,7 +437,7 @@ app.post('/api/render', async (req, res) => {
             ? { codec: 'prores', proResProfile: '4444', imageFormat: 'png', pixelFormat: 'yuva444p10le' }
             : format === 'webm'
               ? { codec: 'vp9', imageFormat: 'png', pixelFormat: 'yuva420p', crf: 20 }
-              : { codec: 'h264', crf: 18 };
+              : { codec: 'h264', imageFormat: 'png', crf: 15 };
         await renderMedia({
           composition,
           serveUrl,

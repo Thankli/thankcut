@@ -31,14 +31,14 @@ export const meta = {
 /** Native 60fps Template Gallery showcasing built-in ThankCut templates */
 function NativeTemplateGallery60fps({ t, k }: { t: number; k: number }) {
   const lt = Math.max(0, t - 5.20);
-  const base = 'http://127.0.0.1:3001/api/templates/previews/';
+  const base = 'http://127.0.0.1:3001/api/template-preview/';
   const items = [
-    { img: `${base}viral-pro.jpg`, name: '天空日落 Pro · 成片级', tag: '60fps' },
-    { img: `${base}viral-sky.jpg`, name: '天空日落 · 口播讲解', tag: '热门' },
-    { img: `${base}viral-orange.jpg`, name: '暖橙渐变 · 爆款口播', tag: '高能' },
-    { img: `${base}viral-checker.jpg`, name: '棋盘格便签 · 干货拆解', tag: '极简' },
-    { img: `${base}tech-card.jpg`, name: '白底卡片 · 科技讲解', tag: '科技' },
-    { img: `${base}screen-dive-v2.jpg`, name: '屏幕穿越 · 软件演示', tag: '运镜' },
+    { img: `${base}orange-sunset-pro.jpg`, name: '橙色 Pro 落日模版 · 天空日落', tag: '60fps' },
+    { img: `${base}orange-sunset-pro.jpg`, name: '6 层长虹玻璃竖纹背景', tag: '核心' },
+    { img: `${base}orange-sunset-pro.jpg`, name: '宝石蓝玻璃卡 + 爱马仕橙', tag: '质感' },
+    { img: `${base}orange-sunset-pro.jpg`, name: '6 大 Pro 级时间驱动组件', tag: '高能' },
+    { img: `${base}orange-sunset-pro.jpg`, name: '双语字幕 + 逐字提前卡点', tag: '跟手' },
+    { img: `${base}orange-sunset-pro.jpg`, name: 'PNG 无损抓帧 crf 15', tag: '超清' },
   ];
   const activeIdx = lt < 1.6 ? 0 : lt < 3.2 ? 1 : 2;
 

@@ -115,7 +115,7 @@ export const TOOL_DEFS = [
   {
     name: 'get_template',
     description: '读取一个风格模板的完整制作说明。使用模板时必须严格按它的全局设置、结构、对照表和检查清单制作。',
-    parameters: { type: 'object', properties: { id: { type: 'string', description: '模板 id 或名称，如 "tech-card"' } }, required: ['id'] },
+    parameters: { type: 'object', properties: { id: { type: 'string', description: '模板 id 或名称，如 "orange-sunset-pro"' } }, required: ['id'] },
   },
   {
     name: 'generate_image',
@@ -180,7 +180,7 @@ export const TOOL_DEFS = [
     parameters: {
       type: 'object',
       properties: {
-        template: { type: 'string', description: '风格模板 id（可选），如 "tech-card"' },
+        template: { type: 'string', description: '风格模板 id（可选），如 "orange-sunset-pro"' },
         density: { type: 'string', enum: ['low', 'normal', 'high'], description: '音效密度：low 克制 / normal 适中（默认）/ high 热闹' },
         seed: { type: 'number', description: '换一个数字就换一组搭配（可选）' },
       },
