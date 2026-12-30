@@ -7,8 +7,12 @@
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-green.svg)](https://nodejs.org/)
 [![MCP Ready](https://img.shields.io/badge/MCP-13%20AI%20Clients-ff7a45.svg)](#支持一键装入的-13-个-ai-agent-平台)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-lightgrey.svg)](#一句话发给你的-ai-agent装完右侧直接开剪)
+[![WeChat](https://img.shields.io/badge/交流群%20%2F%20部署协助-扫码加作者微信-07c160.svg)](#本地部署协助交流群与更多模板)
 
 ![ThankCut 工作台界面](./docs/screenshot-workbench.png)
+
+> **100% 纯本地开源运行，无任何云端依赖。**  
+> 会用 AI Agent / 命令行可直接按下方教程免费部署；如果不想折腾 Node / Python / MCP 环境，需要 **本地部署协助、交流群或更多商用动效风格模板**，可直接滑到底部 [扫码加作者微信](#本地部署协助交流群与更多模板)。
 
 ---
 
@@ -169,11 +173,19 @@ thankcut/
 
 ---
 
-## 可选 · 与云端站联动
+## 本地部署协助、交流群与更多模板
 
-**不接任何云端站，ThankCut 的全部核心功能（可视化剪辑、AI Agent MCP 操控、内置 AI 助手、语音转字幕、动效渲染与导出）均 100% 纯本地可用。**
+**ThankCut 核心引擎与内置终版模板 100% 纯本地免费开源运行，无需依赖任何云端网站。**
 
-如果你同时使用 [thankli.cn](https://thankli.cn/)（云端写稿 / 配音 / 生图），本机服务启动在 `http://127.0.0.1:3001` 后，也可直接在网站左侧「一键剪辑 → 检测本机引擎」推送素材到本机工作台继续剪辑。
+如果你在使用过程中有以下需求，欢迎直接微信扫码联系作者（备注 **`ThankCut`**）：
+
+- **加入交流群**：获取版本更新、MCP 接法分享与部署踩坑互助；
+- **本地部署协助**：电脑装 Node / Python / `faster-whisper` / 剪映草稿环境报错，需要 1 对 1 远程协助跑通；
+- **更多风格模板与定制**：需要除 `orange-sunset-pro` 外的其他商业口播风格模板，或团队/博主专属动效模板定制。
+
+<p align="left">
+  <img src="./docs/wechat-qr.jpg" alt="作者微信二维码（李谢谢）" width="240" />
+</p>
 
 ---
 

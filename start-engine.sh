@@ -30,5 +30,5 @@ export WORKBENCH_OPEN="${WORKBENCH_OPEN:-1}"
 export PYTHONIOENCODING="utf-8"
 
 echo "[2/2] 正在启动本地剪辑引擎：http://127.0.0.1:$PORT"
-echo "启动完成后，打开 http://127.0.0.1:$PORT 或回到 https://thankli.cn/ 点击「检测本机引擎」即可使用！"
+echo "启动完成后，打开 http://127.0.0.1:$PORT 即可开始使用！"
 exec node "$ROOT/server/index.mjs"

@@ -4,7 +4,7 @@ $Root = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location $Root
 
 Write-Host "===============================================" -ForegroundColor Cyan
-Write-Host "  ThankCut 一键剪辑本地引擎 · 云端直连版" -ForegroundColor Cyan
+Write-Host "  ThankCut 开源本地剪辑引擎 (Windows)" -ForegroundColor Cyan
 Write-Host "===============================================" -ForegroundColor Cyan
 
 $node = Get-Command node -ErrorAction SilentlyContinue
@@ -39,6 +39,6 @@ if (-not $env:WORKBENCH_OPEN) { $env:WORKBENCH_OPEN = "1" }
 $env:PYTHONIOENCODING = "utf-8"
 
 Write-Host "[2/2] 正在启动本地剪辑引擎：http://127.0.0.1:$Port" -ForegroundColor Green
-Write-Host "启动完成后，回到 https://thankli.cn/ 左侧「一键剪辑」点击「检测本机引擎」即可无缝使用！" -ForegroundColor Cyan
+Write-Host "启动完成后，在浏览器打开 http://127.0.0.1:$Port 即可开始剪辑！" -ForegroundColor Cyan
 Write-Host "（保持本窗口开启；按 Ctrl+C 可停止）" -ForegroundColor DarkGray
 & node (Join-Path $Root "server\index.mjs")

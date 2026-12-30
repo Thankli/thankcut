@@ -19,8 +19,8 @@ import { ROOT, WS, MEDIA, EXPORTS, PROJECT, newId as id, probe, ingest, mediaFil
 const PORT = Number(process.env.WORKBENCH_PORT || 3001);
 const app = express();
 
-// Allow https://thankli.cn (cloud workbench) and localhost origins to talk to the local engine.
-const ALLOWED_ORIGINS = /^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?$|^https:\/\/(www\.)?thankli\.cn$/i;
+// Allow localhost origins to talk to the local engine.
+const ALLOWED_ORIGINS = /^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/i;
 app.use((req, res, next) => {
   const origin = req.headers.origin;
   if (origin && ALLOWED_ORIGINS.test(origin)) {
