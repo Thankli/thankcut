@@ -9,8 +9,9 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-lightgrey.svg)](#一句话发给你的-ai-agent装完右侧直接开剪)
 [![WeChat](https://img.shields.io/badge/交流群%20%2F%20部署协助-扫码加作者微信-07c160.svg)](#本地部署协助交流群与更多模板)
 
-![ThankCut 工作台界面](./docs/screenshot-workbench.png)
+![ThankCut 实录演示：AI Agent 编排多轨动效 → 一键拆层导进剪映草稿箱](./docs/demo.gif)
 
+> **实录演示**：左侧发一句话给 AI Agent，右侧实时生成 63 个画面片段 + 108 条双语字幕 + 171 个音效的多轨工程，支持时间轴可视化微调，并一键拆层装进 **剪映专业版草稿箱 / PR / 达芬奇**。  
 > **100% 纯本地开源运行，无任何云端依赖。**  
 > 会用 AI Agent / 命令行可直接按下方教程免费部署；如果不想折腾 Node / Python / MCP 环境，需要 **本地部署协助、交流群或更多商用动效风格模板**，可直接滑到底部 [扫码加作者微信](#本地部署协助交流群与更多模板)。
 
